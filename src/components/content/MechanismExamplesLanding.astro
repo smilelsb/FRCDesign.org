@@ -218,7 +218,7 @@ const categories = [
         <div class="featured-body">
           <p class="category-label">{example.category}</p>
           <h3><a href={example.href} class="featured-card-link">{example.title}</a></h3>
-          <p set:html={renderGlossaryDescription(example.description)} />
+          <p set:html={renderGlossaryDescription(example.description, isChinese)} />
         </div>
       </article>
     ))}
@@ -247,7 +247,7 @@ const categories = [
         </div>
         <div class="library-body">
           <h3>{category.title}</h3>
-          <p set:html={renderGlossaryDescription(category.description)} />
+          <p set:html={renderGlossaryDescription(category.description, isChinese)} />
           <div class="library-links">
             {category.links.map((link) => (
               <a

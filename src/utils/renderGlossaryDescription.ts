@@ -22,10 +22,10 @@ const glossaryPattern = new RegExp(
   'gi'
 );
 
-export const renderGlossaryDescription = (description: string) =>
+export const renderGlossaryDescription = (description: string, isChinese = false) =>
   escapeHtml(description).replace(glossaryPattern, (match, prefix, term) => {
     const entry = glossaryByTerm.get(term.toLowerCase());
     if (!entry) return match;
 
-    return `${prefix}<span class="glossary-term" data-tooltip="${escapeHtml(entry.definition)}">${term}</span>`;
+    return `${prefix}<span class="glossary-term" data-tooltip="${escapeHtml(isChinese ? entry.definitionZh : entry.definition)}">${term}</span>`;
   });

@@ -1,0 +1,33 @@
+---
+title: 社区自制零件
+description: 适用于激光切割和 3D 打印的自定义零件文件，让收纳整理和装配更加轻松
+---
+
+import { CardGrid } from '@astrojs/starlight/components';
+import CustomCard from '@components/homepage/CustomCard.astro';
+
+我们整理了一份社区自制零件文件清单，涵盖各种工具和辅助定位件，可帮助你的队伍改善收纳整理或工程流程。这些零件不同于 FRCDesignLib 中收录的机器人零部件。
+
+<Aside type="tip" title="Tip（提示）">
+每个自定义零件的标题都链接到对应文件（存放在文件共享服务上）。如果发现链接失效，请在 Discord 服务器上反馈。
+</Aside>
+
+## 推荐
+这些 FeatureScript（自定义特征脚本）是改善 Onshape 工作流程的必备工具。其中许多由 FRC 社区成员开发，并且维护良好。
+
+<CardGrid>
+
+<CustomCard title="可配置皮带收纳架" subTitle="" href="https://cad.onshape.com/documents/eb4463b2e31b03ac5dff3d21/w/c4234d2e2043996b4aa0f04f/e/ee8b88f4d2f1958d70079a4a">
+<hr/>
+<ContentFigure src="./img/community-parts/belt-organizer.png" alt="可配置皮带收纳架" width="80%" />
+
+- 灵感来自 3005 队的设计，并由 Discord 用户 corgistrike 改进
+- 皮带可从收纳架的平直处滑入和滑出，方便存放和取用
+- 可通过 Onshape 文档中的配置，为每种皮带尺寸生成不同的收纳架
+- 根据配置自动生成标签
+- 可导出 DXF 文件，用于激光切割或其他二维加工工艺
+
+</CustomCard>
+
+
+</CardGrid>

@@ -38,7 +38,8 @@ const isMechanismExamplesPage =
 	Astro.url.pathname === '/zh/mechanism-examples/' ||
 	Astro.url.pathname === '/mechanism-examples/' ||
 	Astro.url.pathname.startsWith('/mechanism-examples/');
-const isResourcesPage = Astro.url.pathname === '/resources/';
+const isResourcesPage =
+	Astro.url.pathname === '/resources/' || Astro.url.pathname === '/zh/resources/';
 // Detect 404 page by empty hero on a splash template (home page has tagline/image/actions so it won't match)
 const isSplashPage = data.template === 'splash';
 const hasHeroContent = Boolean(tagline || image || actions.length > 0);

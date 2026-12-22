@@ -5,7 +5,7 @@ description: 建模一个伸缩钩
 
 import ContentRow from '@components/content/ContentRow.astro';
 
-在本练习中，你将建模一个伸缩爬升机构。这个机构使用 [WCP GreyT 伸缩轴承块](https://wcproducts.com/products/greyt-telescope) 和 [REV MAXPlanetary](https://www.revrobotics.com/frc/maxplanetary-system/) 安装齿轮箱板。建模时一定要特别注意钩子和齿轮箱相关草图。
+在本练习中，你将建模一个伸缩爬升机构。这个机构使用 [WCP GreyT 伸缩轴承块](https://wcproducts.com/products/greyt-telescope) 和用于安装 [REV MAXPlanetary](https://www.revrobotics.com/frc/maxplanetary-system/) 的齿轮箱板。建模时一定要特别注意钩子和齿轮箱相关草图。
 
 <Aside type="caution" title="Warning（警告）">
 从这里开始，轴的具体长度和同步带偏移量可能不会再全部给出。设置距离时，你需要考虑哪些零部件会安装到轴上。必要时，之后回头修改这些长度也是可以的。当你开始设计自己的机构时，不会有一步一步的详细指南！这些练习会随着你的进步逐渐减少保护性引导，帮助你为建造季做好准备。如果遇到困难，可以参考 [答案文档](https://cad.onshape.com/documents/99b4fd36c41bdb5b3e6d5ceb/w/f8e04439667e38aedb8f8196/e/8843ec3a6b3828f461343955)，或向导师寻求帮助！
@@ -62,7 +62,7 @@ import ContentRow from '@components/content/ContentRow.astro';
   拉伸钩子，然后拉伸安装孔，切穿管材和防压块。同时添加钩子隔套。
 
   ![](https://www.youtube.com/embed/Kt2l8vujAUE)
-  建模钩子的 3D 打印隔套。开启草图 imprinting 后，只需要画出 3D 打印块起始位置的线。不需要使用 `Use`（使用投影）特征把钩子轮廓复制到草图中。
+  建模钩子的 3D 打印隔套。开启草图压印（imprinting）后，只需要画出 3D 打印块起始位置的线。不需要使用 `Use`（使用投影）特征把钩子轮廓复制到草图中。
 
   ![](../img/1c/telescope/parts-8.webp)
   在管材外侧绘制齿轮箱安装板草图。3/8" 夹紧隔套与管材之间应留有 0.01" 小间隙，确保齿轮箱可以正确装配。13.75 mm 构造圆表示圆角六角卷线轮。板件左侧的点上会放置一个孔。
@@ -107,7 +107,7 @@ import ContentRow from '@components/content/ContentRow.astro';
   从 [WCP GreyT 伸缩机构文档](https://cad.onshape.com/documents/3f21b4b70302525a1e1f2c29/w/8a0cc0fbacf79d2c4a8d3c83/e/4646e6fc60ff8c4fe2a9d4dd) 或 FRCDesignLib 中插入并紧固 WCP GreyT 伸缩轴承块。
 
   ![](https://www.youtube.com/embed/i4Kcsdnsk8A)
-  使用两个 `Slider`（滑动）配合约束内级。通过使用两个滑动配合，一个在底部、一个在顶部，内级运动约束会随基础级长度变化保持参数化。我们不需要显式指定行程长度。
+  使用两个 `Slider`（滑动）配合约束内级。通过使用两个滑块配合，一个在底部、一个在顶部，内级运动约束会随基础级长度变化保持参数化。我们不需要显式指定行程长度。
 
   ![](../img/1c/telescope/assy-5.webp)
   紧固隔套并进行仿制。将轴承插入并紧固到板件和轴上。注意，板件上只需要一个轴承，因为 MAXPlanetary 齿轮箱输出端已经有另一个轴承；我们不希望过度约束这根轴。
@@ -131,7 +131,7 @@ import ContentRow from '@components/content/ContentRow.astro';
 
 ## 剖视图
 
-剖视图是一个很有用的工具，可以沿指定平面切开零件或装配体，从而显示内部特征。你可以选择平面、平面面、圆柱、圆锥或配合连接器作为剖切平面。也可以选择在剖视图中包含或排除特定零件。
+剖视图是一个很有用的工具，可以沿指定平面切开零件或装配体，从而显示内部特征。你可以选择基准平面、零件上的平整表面、圆柱、圆锥或配合连接器作为剖切平面。也可以选择在剖视图中包含或排除特定零件。
 
 <Aside type="tip" title="Tip（提示）：创建剖视图">
 <ContentFigure src="6oiVBMGkCOs">创建剖视图，以便更清楚地查看定位螺栓。</ContentFigure>

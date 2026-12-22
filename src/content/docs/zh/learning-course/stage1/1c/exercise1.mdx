@@ -5,10 +5,10 @@ description: 建模一个平直拾取机构
 
 import ContentRow from '@components/content/ContentRow.astro';
 
-在本练习中，你将建模一种较为平直的策略物道具拾取机构。这个机构包含转轴柔性轮、同步带减速传动和管塞等设计元素。
+在本练习中，你将建模一种较为平直的策略物道具拾取机构。这个机构包含活轴柔性轮、同步带减速传动和管塞等设计元素。
 
 ## 管塞
-管塞是一种构建简单、结构可靠的零件。
+管塞非常适合用来搭建简单而坚固的结构。
 包括 [WCP](https://wcproducts.com/products/tube-plugs)、[REV](https://www.revrobotics.com/MAXTube-Endcaps/)、[Andymark](https://www.andymark.com/products/tube-plugs) 和 [Last Anvil](https://lastanvil.com/products/1-x-1-x-0-0625-end-cap) 在内的许多供应商，都提供适用于不同管材尺寸的管塞。
 它们可以用来把板件连接到管材开口面上，也可以在不使用加强板的情况下把管材彼此连接起来。
 
@@ -50,10 +50,10 @@ import ContentRow from '@components/content/ContentRow.astro';
   画出两个同步带轮的分度圆，并添加连接线表示同步带路径。使用 Origin Cube 的 PulleyPD 函数定义同步带轮的分度圆。
 
   ![](../img/1c/flat-intake/parts-5.webp)
-  画一个矩形表示 2"×1" 管材。这个矩形尺寸标注在滚轮的上方，切数值6边缘与底部管材边缘对齐。
+  画一个矩形表示 2"×1" 管材。这个矩形应位于轮子上方，以轮子为基准标注间距，且边缘与底部管材边缘对齐。
 
   ![](../img/1c/flat-intake/parts-6.webp)
-  以偏离原点的配合连接器为基准新建草图，该草图需按图示向 ** 右（Right）** 方向偏移
+  以偏离原点的配合连接器为基准新建草图，该草图需按图示向“右（Right）”方向偏移。
 
   ![](../img/1c/flat-intake/parts-7.webp)
   使用 “Use”（使用投影）工具，从布局草图中投影管材矩形。确保这些线不是构造线，因为之后需要将它们拉伸。

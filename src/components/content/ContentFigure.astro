@@ -222,7 +222,7 @@ const figureStyle = [
         <div class:list={['content-figure-video']} style={hasBorder ? `border: ${borderStyle};` : undefined}>
           <iframe
             src={embedUrl}
-            title="YouTube video"
+            title={/^\/zh(?:\/|$)/.test(Astro.url.pathname) ? 'YouTube 视频' : 'YouTube video'}
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen

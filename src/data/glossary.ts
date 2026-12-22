@@ -140,7 +140,7 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Zombie-Axle",
     definition: "Typically used on pivots - A zombie axle spins with the mechanism, but is transferring little to no torque through it. Commonly used to put an encoder on the pivot point",
-    definitionZh: "多用于枢轴机构；轴随机构转动但几乎不传递扭矩，常用于在枢轴点安装编码器，即惰轴"
+    definitionZh: "多用于枢轴机构；轴随机构转动但几乎不传递扭矩，常用于在枢轴点安装编码器，即僵尸轴"
   },
 
   // Electronics

@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { renderGlossaryDescription } from '../../utils/renderGlossaryDescription';
+import { isChinesePath } from '../../config/navConfig';
 
 interface MechanismCard {
   title: string;
@@ -15,19 +16,20 @@ interface Props {
 }
 
 const { cards } = Astro.props;
+const isChinese = isChinesePath(Astro.url.pathname);
 
 ---
 
 <div class:list={['mechanism-card-grid', { 'is-single': cards.length === 1 }]}>
   {cards.map((card) => (
-    <a href={card.href} class="mechanism-card" aria-label={`Open ${card.title}`}>
+    <a href={card.href} class="mechanism-card" aria-label={isChinese ? `打开 ${card.title}` : `Open ${card.title}`}>
       <span class="mechanism-card-media">
         <Image src={card.image} alt={card.imageAlt} loading="lazy" data-no-lightbox />
       </span>
       <span class="mechanism-card-body">
-        <span class="mechanism-card-meta">{card.href.startsWith('http') ? 'CAD reference' : 'In-depth guide'}</span>
+        <span class="mechanism-card-meta">{card.href.startsWith('http') ? (isChinese ? 'CAD 参考' : 'CAD reference') : (isChinese ? '深入详解' : 'In-depth guide')}</span>
         <span class="mechanism-card-title">{card.title}</span>
-        <span class="mechanism-card-description" set:html={renderGlossaryDescription(card.description)} />
+        <span class="mechanism-card-description" set:html={renderGlossaryDescription(card.description, isChinese)} />
       </span>
     </a>
   ))}
